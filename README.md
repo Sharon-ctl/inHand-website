@@ -1,6 +1,6 @@
 # Melora inHand website
 
-A mobile-first, dependency-free landing page for Melora inHand. It uses plain HTML, CSS, and JavaScript and can be hosted on GitHub Pages.
+A mobile-first, dependency-free website for Melora inHand, intended for Vercel hosting. It uses plain HTML, CSS, and JavaScript. Dedicated Privacy Policy and Terms & Conditions pages are linked from the home page and from each other.
 
 ## Latest APK
 
