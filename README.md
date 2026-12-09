@@ -6,9 +6,9 @@ A mobile-first, dependency-free landing page for Melora inHand. It uses plain HT
 
 All download buttons point to GitHub's stable releases/latest/download/Melora-inHand.apk URL. GitHub redirects that URL to the APK attached to the newest release. The version label is fetched from GitHub's public Releases API and gracefully falls back to “latest” if the API is unavailable.
 
-## Publish
+## Deploy with Vercel
 
-The Deploy GitHub Pages workflow publishes the repository root on pushes to main. In repository settings, set Pages → Build and deployment → Source to GitHub Actions. The site is served at https://sharon-ctl.github.io/inHand-website/.
+Import this repository in Vercel: https://vercel.com/new/import?s=https://github.com/Sharon-ctl/inHand-website. Choose the **Other** framework preset, leave the build command empty, and set the output directory to `.`. After the first deployment, connect the repository so pushes to `main` deploy automatically.
 
 ## Develop
 
