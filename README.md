@@ -8,7 +8,7 @@ All download buttons point to GitHub's stable releases/latest/download/Melora-in
 
 ## Deploy with Vercel
 
-Import this repository in Vercel: https://vercel.com/new/import?s=https://github.com/Sharon-ctl/inHand-website. Choose the **Other** framework preset, leave the build command empty, and set the output directory to `.`. After the first deployment, connect the repository so pushes to `main` deploy automatically.
+In Vercel, create a **New Project** and import the existing `Sharon-ctl/inHand-website` repository. Vercel is configured for the **Other** framework preset and serves the repository root without a build step. Connect the repository so future pushes to `main` deploy automatically.
 
 ## Develop
 
